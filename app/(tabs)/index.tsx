@@ -38,6 +38,7 @@ export default function HomeScreen() {
           onPress={() => setValue((prev) => prev + "DDDDDD")}
         />
         <Button title="clear" onPress={() => setValue("")} />
+        <Button title="reanimated" onPress={() => router.push("/reanimated")} />
       </View>
 
       {/* Bottom */}
