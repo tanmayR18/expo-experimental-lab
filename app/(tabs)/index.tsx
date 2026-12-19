@@ -1,6 +1,6 @@
 // import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { router } from "expo-router";
-import { useRef, useState } from "react";
+import { type ComponentRef, useRef, useState } from "react";
 import {
   Button,
   Platform,
@@ -15,7 +15,7 @@ import {
 export default function HomeScreen() {
   // const insets = useSafeAreaInsets();
   const [value, setValue] = useState("");
-  const scrollViewRef = useRef<ScrollView>(null);
+  const scrollViewRef = useRef<ComponentRef<typeof ScrollView>>(null);
 
   return (
     <View style={[styles.container]}>
