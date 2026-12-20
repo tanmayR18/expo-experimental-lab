@@ -1,6 +1,10 @@
 // Top-level build file where you can add configuration options common to all sub-projects/modules.
 
 buildscript {
+  ext {
+    // react-native-skia v3 (Graphite) binaries need API 26+
+    minSdkVersion = 26
+  }
   repositories {
     google()
     mavenCentral()
